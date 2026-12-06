@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <!-- The tab icon: a rounded blue square with a white book.
+       appearance.js replaces it with the chosen accent colour. -->
+  <rect width="24" height="24" rx="6" fill="hsl(217, 78%, 52%)"/>
+  <g transform="translate(4 4) scale(0.667)" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+  </g>
+</svg>
